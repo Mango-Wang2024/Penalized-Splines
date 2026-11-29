@@ -74,7 +74,7 @@ The prepared response, fixed matrix and separate penalized matrices are passed d
 
 Independent Julia tests cover **1, 2, 3 and 10 components**, including unequal block sizes. They compare fitted coefficients, responses and the REML objective against a direct Gaussian covariance calculation, check basis invariance, and cover repeated random-effect columns, zero variance and invalid inputs. Preparation tests also assemble and evaluate variable-length component lists. These checks do not add a separate fixed-$\lambda$ fitting stage.
 
-The joint fit uses tighter numerical stopping settings for reliable parameter comparisons: Julia uses objective tolerances `ftol_rel=1e-14`, `ftol_abs=1e-12`; R uses `nlme`'s `nlminb` option with `rel.tol=1e-14`, `x.tol=1e-12` and `sing.tol=1e-25`. These are solver settings, separate from the acceptance thresholds above. Neither fit receives the other branch's estimates.
+Julia uses MixedModels' default stopping settings, the same as [UnfoldPenalizedSplines.jl](https://github.com/Mango-Wang2024/UnfoldPenalizedSplines.jl) (MixedModels 5.9.0: `ftol_rel=1e-12`, `ftol_abs=1e-8`, `xtol_abs=1e-10`). The R reference keeps tighter settings: `nlme`'s `nlminb` option with `rel.tol=1e-14`, `x.tol=1e-12` and `sing.tol=1e-25`. These are solver settings, separate from the acceptance thresholds above. Neither fit receives the other branch's estimates.
 
 The same fitted-response criterion is applied to individual centered spline contributions and predictions on the common evaluation grid. Input comparisons use a $10^{-12}$ threshold. File fingerprints check every saved data, term, knot and grid file used by R.
 
