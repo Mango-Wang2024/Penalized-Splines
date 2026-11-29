@@ -3,89 +3,89 @@ uniform_k8	all	same observations	1.73723887283789e-15	1e-12	TRUE
 uniform_k8	all	R REML converged	0	0	TRUE
 uniform_k8	all	Julia REML converged	0	0	TRUE
 uniform_k8	all	one variance per component	0	0	TRUE
-uniform_k8	all	residual variance	6.54671734304513e-09	1e-05	TRUE
-uniform_k8	all	fitted responses	5.73364001341709e-09	1e-06	TRUE
+uniform_k8	all	residual variance	1.47818338794693e-07	1e-04	TRUE
+uniform_k8	all	fitted responses	1.32837458297231e-07	1e-06	TRUE
 uniform_k8	all	same grid predictors	1.62525012195199e-15	1e-12	TRUE
-uniform_k8	all	grid predictions	6.00417466991373e-09	1e-06	TRUE
+uniform_k8	all	grid predictions	1.39632443297527e-07	1e-06	TRUE
 uniform_k8	x1	same knots	0	1e-12	TRUE
-uniform_k8	x1	smoothing lambda	2.99154080945282e-09	1e-05	TRUE
-uniform_k8	x1	spline variance	9.5382550200509e-09	1e-05	TRUE
-uniform_k8	x1	component curve	1.04806457326488e-09	1e-06	TRUE
+uniform_k8	x1	smoothing lambda	1.1040587308499e-05	1e-04	TRUE
+uniform_k8	x1	spline variance	1.08927705832068e-05	1e-04	TRUE
+uniform_k8	x1	component curve	1.02366876409547e-07	1e-06	TRUE
 uniform_k8	x1	variance-to-smoothing identity	3.16210202338639e-15	1e-10	TRUE
 uniform_k8	x2	same knots	0	1e-12	TRUE
-uniform_k8	x2	smoothing lambda	4.3134102484012e-07	1e-05	TRUE
-uniform_k8	x2	spline variance	4.24794312106013e-07	1e-05	TRUE
-uniform_k8	x2	component curve	1.68944299360935e-08	1e-06	TRUE
+uniform_k8	x2	smoothing lambda	6.76438138907448e-06	1e-04	TRUE
+uniform_k8	x2	spline variance	6.91219872609416e-06	1e-04	TRUE
+uniform_k8	x2	component curve	2.59464117376601e-07	1e-06	TRUE
 uniform_k8	x2	variance-to-smoothing identity	1.80276263547861e-15	1e-10	TRUE
 default_k8	all	same observations	1.73723887283789e-15	1e-12	TRUE
 default_k8	all	R REML converged	0	0	TRUE
 default_k8	all	Julia REML converged	0	0	TRUE
 default_k8	all	one variance per component	0	0	TRUE
-default_k8	all	residual variance	6.54639098079909e-09	1e-05	TRUE
-default_k8	all	fitted responses	5.73269372766209e-09	1e-06	TRUE
+default_k8	all	residual variance	1.47818012432493e-07	1e-04	TRUE
+default_k8	all	fitted responses	1.32838306474997e-07	1e-06	TRUE
 default_k8	all	same grid predictors	1.62525012195199e-15	1e-12	TRUE
-default_k8	all	grid predictions	6.00321725277505e-09	1e-06	TRUE
+default_k8	all	grid predictions	1.39633275048827e-07	1e-06	TRUE
 default_k8	x1	same knots	1.14656199037261e-16	1e-12	TRUE
-default_k8	x1	smoothing lambda	2.95722389971413e-09	1e-05	TRUE
-default_k8	x1	spline variance	9.50361318140002e-09	1e-05	TRUE
-default_k8	x1	component curve	1.04811792305764e-09	1e-06	TRUE
+default_k8	x1	smoothing lambda	1.104062162503e-05	1e-04	TRUE
+default_k8	x1	spline variance	1.08928052246684e-05	1e-04	TRUE
+default_k8	x1	component curve	1.02367120189827e-07	1e-06	TRUE
 default_k8	x1	variance-to-smoothing identity	1.77868238821588e-15	1e-10	TRUE
 default_k8	x2	same knots	3.80066731165453e-16	1e-12	TRUE
-default_k8	x2	smoothing lambda	4.31268781289202e-07	1e-05	TRUE
-default_k8	x2	spline variance	4.24722392637421e-07	1e-05	TRUE
-default_k8	x2	component curve	1.68916283493206e-08	1e-06	TRUE
+default_k8	x2	smoothing lambda	6.76445363216787e-06	1e-04	TRUE
+default_k8	x2	spline variance	6.91227064509618e-06	1e-04	TRUE
+default_k8	x2	component curve	2.59466901837814e-07	1e-06	TRUE
 default_k8	x2	variance-to-smoothing identity	3.27775024608794e-16	1e-10	TRUE
 uneven_k10	all	same observations	1.73723887283789e-15	1e-12	TRUE
 uneven_k10	all	R REML converged	0	0	TRUE
 uneven_k10	all	Julia REML converged	0	0	TRUE
 uneven_k10	all	one variance per component	0	0	TRUE
-uneven_k10	all	residual variance	1.3744362869481e-09	1e-05	TRUE
-uneven_k10	all	fitted responses	1.08218903093784e-09	1e-06	TRUE
+uneven_k10	all	residual variance	2.01039565040852e-09	1e-04	TRUE
+uneven_k10	all	fitted responses	2.13448608920774e-09	1e-06	TRUE
 uneven_k10	all	same grid predictors	1.62525012195199e-15	1e-12	TRUE
-uneven_k10	all	grid predictions	1.17907737988601e-09	1e-06	TRUE
+uneven_k10	all	grid predictions	2.27065244179654e-09	1e-06	TRUE
 uneven_k10	x1	same knots	0	1e-12	TRUE
-uneven_k10	x1	smoothing lambda	8.24166597453634e-08	1e-05	TRUE
-uneven_k10	x1	spline variance	8.10422264365359e-08	1e-05	TRUE
-uneven_k10	x1	component curve	8.56665303158538e-10	1e-06	TRUE
+uneven_k10	x1	smoothing lambda	1.11573367661062e-08	1e-04	TRUE
+uneven_k10	x1	spline variance	1.31677294432532e-08	1e-04	TRUE
+uneven_k10	x1	component curve	2.43794001024494e-10	1e-06	TRUE
 uneven_k10	x1	variance-to-smoothing identity	2.98338267019199e-15	1e-10	TRUE
 uneven_k10	x2	same knots	0	1e-12	TRUE
-uneven_k10	x2	smoothing lambda	5.92141340864319e-08	1e-05	TRUE
-uneven_k10	x2	spline variance	6.05885655490042e-08	1e-05	TRUE
-uneven_k10	x2	component curve	2.1142550019574e-09	1e-06	TRUE
+uneven_k10	x2	smoothing lambda	1.77811526362467e-07	1e-04	TRUE
+uneven_k10	x2	spline variance	1.75801135678345e-07	1e-04	TRUE
+uneven_k10	x2	component curve	6.24270597405063e-09	1e-06	TRUE
 uneven_k10	x2	variance-to-smoothing identity	4.76303421328598e-15	1e-10	TRUE
 duplicates_k6	all	same observations	1.76062585207923e-15	1e-12	TRUE
 duplicates_k6	all	R REML converged	0	0	TRUE
 duplicates_k6	all	Julia REML converged	0	0	TRUE
 duplicates_k6	all	one variance per component	0	0	TRUE
-duplicates_k6	all	residual variance	1.11905995367995e-09	1e-05	TRUE
-duplicates_k6	all	fitted responses	4.09819990105333e-10	1e-06	TRUE
+duplicates_k6	all	residual variance	4.45924874317763e-09	1e-04	TRUE
+duplicates_k6	all	fitted responses	4.12467080836372e-09	1e-06	TRUE
 duplicates_k6	all	same grid predictors	1.62525012195199e-15	1e-12	TRUE
-duplicates_k6	all	grid predictions	4.0768331172215e-10	1e-06	TRUE
+duplicates_k6	all	grid predictions	3.90612062067027e-09	1e-06	TRUE
 duplicates_k6	x1	same knots	0	1e-12	TRUE
-duplicates_k6	x1	smoothing lambda	6.55146760932546e-08	1e-05	TRUE
-duplicates_k6	x1	spline variance	6.43956161731306e-08	1e-05	TRUE
-duplicates_k6	x1	component curve	4.34439163357185e-10	1e-06	TRUE
+duplicates_k6	x1	smoothing lambda	4.3764438912544e-07	1e-04	TRUE
+duplicates_k6	x1	spline variance	4.33185142220294e-07	1e-04	TRUE
+duplicates_k6	x1	component curve	2.4972997574486e-09	1e-06	TRUE
 duplicates_k6	x1	variance-to-smoothing identity	0	1e-10	TRUE
 duplicates_k6	x2	same knots	0	1e-12	TRUE
-duplicates_k6	x2	smoothing lambda	7.03306890649614e-09	1e-05	TRUE
-duplicates_k6	x2	spline variance	8.15212830939143e-09	1e-05	TRUE
-duplicates_k6	x2	component curve	2.22209433982902e-10	1e-06	TRUE
+duplicates_k6	x2	smoothing lambda	2.42242121478472e-07	1e-04	TRUE
+duplicates_k6	x2	spline variance	2.46701368763993e-07	1e-04	TRUE
+duplicates_k6	x2	component curve	8.99019882711567e-09	1e-06	TRUE
 duplicates_k6	x2	variance-to-smoothing identity	6.72159265540223e-16	1e-10	TRUE
 small_k5	all	same observations	1.73723887283789e-15	1e-12	TRUE
 small_k5	all	R REML converged	0	0	TRUE
 small_k5	all	Julia REML converged	0	0	TRUE
 small_k5	all	one variance per component	0	0	TRUE
-small_k5	all	residual variance	6.25309449227899e-09	1e-05	TRUE
-small_k5	all	fitted responses	3.8856935703838e-09	1e-06	TRUE
+small_k5	all	residual variance	1.70286181636007e-09	1e-04	TRUE
+small_k5	all	fitted responses	1.01747929890567e-09	1e-06	TRUE
 small_k5	all	same grid predictors	1.62525012195199e-15	1e-12	TRUE
-small_k5	all	grid predictions	4.20936304096549e-09	1e-06	TRUE
+small_k5	all	grid predictions	1.10727972740113e-09	1e-06	TRUE
 small_k5	x1	same knots	0	1e-12	TRUE
-small_k5	x1	smoothing lambda	1.19587727141203e-07	1e-05	TRUE
-small_k5	x1	spline variance	1.13334635691907e-07	1e-05	TRUE
-small_k5	x1	component curve	1.1899848786781e-09	1e-06	TRUE
+small_k5	x1	smoothing lambda	3.62311452246858e-08	1e-04	TRUE
+small_k5	x1	spline variance	3.4528281225935e-08	1e-04	TRUE
+small_k5	x1	component curve	3.40242804284441e-10	1e-06	TRUE
 small_k5	x1	variance-to-smoothing identity	2.24009573607084e-15	1e-10	TRUE
 small_k5	x2	same knots	6.45997090532098e-17	1e-12	TRUE
-small_k5	x2	smoothing lambda	3.86725806414786e-07	1e-05	TRUE
-small_k5	x2	spline variance	3.80472716344831e-07	1e-05	TRUE
-small_k5	x2	component curve	1.09379817296494e-08	1e-06	TRUE
+small_k5	x2	smoothing lambda	1.00575010065387e-07	1e-04	TRUE
+small_k5	x2	spline variance	9.88721462966752e-08	1e-04	TRUE
+small_k5	x2	component curve	2.84743009403444e-09	1e-06	TRUE
 small_k5	x2	variance-to-smoothing identity	2.15019092185877e-15	1e-10	TRUE

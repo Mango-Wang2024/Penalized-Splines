@@ -8,7 +8,7 @@ R and Julia independently prepare and fit the same additive model. R uses `mgcv:
 
 <a href="spline_fitting/outputs/shared/comparison/fitted_surfaces.png"><img src="spline_fitting/outputs/shared/comparison/fitted_surfaces.png" alt="Six panels: known, R and Julia surfaces with training observations; and three surface difference maps" width="900"></a>
 
-Panels (a–c) overlay the same **200 training observations** as grey points on translucent surfaces, using identical viewing angles and response limits. The points are noisy observed responses. Panels (d–f) compare surfaces on the prediction grid: (d) Julia minus R, with a maximum absolute difference of **1.19e-08**; (e–f) each fit minus the known surface, sharing a **−0.3 to 0.3** colour scale. Red is positive and blue is negative; all difference scales are centred at zero.
+Panels (a–c) overlay the same **200 training observations** as grey points on translucent surfaces, using identical viewing angles and response limits. The points are noisy observed responses. Panels (d–f) compare surfaces on the prediction grid: (d) Julia minus R, with a maximum absolute difference of **3.82e-07**; (e–f) each fit minus the known surface, sharing a **−0.3 to 0.3** colour scale. Red is positive and blue is negative; all difference scales are centred at zero.
 
 ### Difference from the known surface
 
@@ -26,18 +26,18 @@ Each component has its own $\lambda_j=\sigma^2/r_j^2$. The table compares these 
 
 | Case | Component | R λ<sub>j</sub> | Julia λ<sub>j</sub> | Relative error |
 | --- | --- | ---: | ---: | ---: |
-| `uniform_k8` | $x_1$ | 0.56176456 | 0.56176455 | 2.99e-09 |
-| `uniform_k8` | $x_2$ | 5.4194393 | 5.4194416 | 4.31e-07 |
-| `default_k8` | $x_1$ | 0.56176456 | 0.56176455 | 2.96e-09 |
-| `default_k8` | $x_2$ | 5.4194393 | 5.4194416 | 4.31e-07 |
-| `uneven_k10` | $x_1$ | 4.1679192 | 4.1679195 | 8.24e-08 |
-| `uneven_k10` | $x_2$ | 0.83912958 | 0.83912953 | 5.92e-08 |
-| `duplicates_k6` | $x_1$ | 0.079999323 | 0.079999328 | 6.55e-08 |
-| `duplicates_k6` | $x_2$ | 5.2855236 | 5.2855236 | 7.03e-09 |
-| `small_k5` | $x_1$ | 0.0085183673 | 0.0085183663 | 1.20e-07 |
-| `small_k5` | $x_2$ | 0.20653478 | 0.2065347 | 3.87e-07 |
+| `uniform_k8` | $x_1$ | 0.56176456 | 0.56177076 | 1.10e-05 |
+| `uniform_k8` | $x_2$ | 5.4194393 | 5.4194026 | 6.76e-06 |
+| `default_k8` | $x_1$ | 0.56176456 | 0.56177076 | 1.10e-05 |
+| `default_k8` | $x_2$ | 5.4194393 | 5.4194026 | 6.76e-06 |
+| `uneven_k10` | $x_1$ | 4.1679192 | 4.1679191 | 1.12e-08 |
+| `uneven_k10` | $x_2$ | 0.83912958 | 0.83912973 | 1.78e-07 |
+| `duplicates_k6` | $x_1$ | 0.079999323 | 0.079999358 | 4.38e-07 |
+| `duplicates_k6` | $x_2$ | 5.2855236 | 5.2855223 | 2.42e-07 |
+| `small_k5` | $x_1$ | 0.0085183673 | 0.0085183676 | 3.62e-08 |
+| `small_k5` | $x_2$ | 0.20653478 | 0.2065348 | 1.01e-07 |
 
-Largest scaled difference in training fitted responses: **5.73e-09**; on the shared evaluation grid: **6.00e-09**.
+Largest scaled difference in training fitted responses: **1.33e-07**; on the shared evaluation grid: **1.40e-07**.
 
 ## Supporting checks
 

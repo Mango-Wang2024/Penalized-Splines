@@ -15,7 +15,7 @@ Further left means faster fitting or fewer allocated bytes. The axes start at **
 
 <a href="qr_agreement.png"><img src="qr_agreement.png" alt="Direct versus QR differences in fitted responses, predictions and smoothing strengths, all below the existing numerical tolerances in five cases" width="575"></a>
 
-Each point shows the direct–QR difference divided by its existing [numerical tolerance](../VALIDATION.md): $10^{-6}$ for fitted responses and grid predictions, and $10^{-5}$ for smoothing strengths. Response differences use scaled vector errors; smoothing differences use relative errors. **Points below 1 pass the comparison.** Every point lies to the left of the dashed tolerance line across all five cases.
+Each point shows the direct–QR difference divided by the [numerical tolerance](../VALIDATION.md) in use when this benchmark was run: $10^{-6}$ for fitted responses and grid predictions, and $10^{-5}$ for smoothing strengths (the smoothing threshold is now $10^{-4}$). Response differences use scaled vector errors; smoothing differences use relative errors. **Points below 1 pass the comparison.** Every point lies to the left of the dashed tolerance line across all five cases.
 
 Both methods passed the R agreement checks and gave practically identical fitted results. The extra QR step provided no measured benefit in these cases, so we use direct fitting.
 
