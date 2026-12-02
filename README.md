@@ -84,3 +84,7 @@ Relative error is the norm of the difference divided by the larger result norm. 
 The interface accepts a variable number of spline components, subject to rank and sample-size requirements. Broader prediction studies and integration with Unfold or UnfoldMixedModels remain future work.
 
 Sources: [BSplineKit](https://jipolanco.github.io/BSplineKit.jl/stable/), [mgcv fitting](https://stat.ethz.ch/R-manual/R-devel/library/mgcv/html/gamm.html), [smooth-to-random preparation](https://stat.ethz.ch/R-manual/R-devel/library/mgcv/html/smooth2random.html), [MixedModels constructors](https://juliastats.org/MixedModels.jl/stable/constructors/), and [MixedModels estimation](https://juliastats.org/MixedModels.jl/stable/optimization/). The [original R call](https://github.com/cran/mgcv/blob/1b6a4c8374612da27e36420b4459e93acb183f2d/R/gamm.r#L1398) is connected to the [captured R inputs](model_preparation/outputs/shared/r_reference/lme_inputs/INPUTS_EXPLAINED.txt).
+
+## Time smoothing (t2)
+
+For continuous EEG models, [time_smoothing](time_smoothing/README.md) checks the package's t2 smoothing across lags against mgcv::gamm with a `t2(x, lag)` term: with the package's default knots, three smoothing strengths per spline agree within 7.7 × 10⁻⁶ and fitted values within 4.2 × 10⁻⁷.
