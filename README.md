@@ -87,4 +87,4 @@ Sources: [BSplineKit](https://jipolanco.github.io/BSplineKit.jl/stable/), [mgcv 
 
 ## Time smoothing (t2)
 
-For continuous EEG models, [time_smoothing](time_smoothing/README.md) checks the package's t2 smoothing across lags against mgcv::gamm with a `t2(x, lag)` term: three smoothing strengths per spline agree within 6 × 10⁻⁷ and fitted values within 3 × 10⁻⁸.
+For continuous EEG models, [time_smoothing](time_smoothing/README.md) checks the package's t2 smoothing across lags against mgcv::gamm with a `t2(x, lag)` term: with the package's default knots, three smoothing strengths per spline agree within 7.7 × 10⁻⁶ and fitted values within 4.2 × 10⁻⁷.

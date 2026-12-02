@@ -20,7 +20,7 @@ Each penalized block has an identity penalty and its own variance, so REML estim
 
 ## Data
 
-[generate.jl](scripts/generate.jl) simulates one channel: 150 events × 13 lags (0–120 ms at 100 Hz), noise SD 0.5. Events follow each other without gaps, so the continuous recording that Unfold fits and the long table that mgcv fits contain the same rows. The predictor's curve and its linear slope both change over time, so each block has something to estimate. Knots are uniform, $k=8$.
+[generate.jl](scripts/generate.jl) simulates one channel: 150 events × 13 lags (0–120 ms at 100 Hz), noise SD 0.5. Events follow each other without gaps, so the continuous recording that Unfold fits and the long table that mgcv fits contain the same rows. The predictor's curve and its linear slope both change over time, so each block has something to estimate. The spline has $k=8$ basis functions with the package's default knots, as in Unfold's `spl`: breakpoints at equally spaced quantiles of the events' predictor values, end knots repeated.
 
 ## Reference
 
@@ -39,8 +39,8 @@ The package's test `test/test-time.jl` fits the same data through Unfold and com
 
 | Block | λ (mgcv) | Relative λ difference |
 | --- | --- | --- |
-| `x` | 1.2514 | 5.9 × 10⁻⁷ |
-| `time` | 0.29821 | 1.9 × 10⁻⁷ |
-| `x × time` | 33.152 | 1.7 × 10⁻⁷ |
+| `x` | 14.554 | 3.4 × 10⁻⁶ |
+| `time` | 0.48105 | 7.7 × 10⁻⁶ |
+| `x × time` | 363.98 | 1.8 × 10⁻⁶ |
 
-Fitted values agree within 2.3 × 10⁻⁸ and the REML criterion within 5 × 10⁻¹².
+Fitted values agree within 4.2 × 10⁻⁷ and the REML criterion within 3 × 10⁻¹⁰.

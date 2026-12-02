@@ -1,7 +1,7 @@
 # Simulate one channel of non-overlapping EEG for the t2 time-smoothing check.
 # Events follow each other with no gap, so the continuous recording and the
 # long table (one row per event and lag) contain exactly the same rows.
-using DelimitedFiles, Random
+using DelimitedFiles, Random, Statistics
 
 out = only(ARGS)
 isdir(out) && !isempty(readdir(out)) && error("Output directory is not empty")
@@ -9,7 +9,7 @@ mkpath(out)
 
 rng = Xoshiro(20261202)
 n, L = 150, 13                       # events and lags (0–120 ms at 100 Hz)
-x = 4 .* rand(rng, n) .- 2           # predictor, inside the knot interval [-2, 2]
+x = 4 .* rand(rng, n) .- 2           # predictor in [-2, 2]
 lags = 0:L-1
 bump(l, centre, width) = exp(-((l - centre) / width)^2)
 # The intercept is the ERP. The predictor's curve and its linear slope both change
@@ -24,6 +24,9 @@ open(joinpath(out, "long.csv"), "w") do io
         println(io, join((e, xe, l, ye, t), ','))
     end
 end
-# Uniform cubic knots for k = 8 basis functions over [-2, 2] (mgcv's bs layout).
-writedlm(joinpath(out, "knots_x.csv"), collect(range(-4.4, 4.4; length=12)), ',')
+# UnfoldPenalizedSplines' default knots for k = 8 (as Unfold's spl): breakpoints at
+# k - 2 equally spaced quantiles of the event predictor, end knots repeated.
+k = 8
+breaks = quantile(x, range(0, 1; length=k - 2))
+writedlm(joinpath(out, "knots_x.csv"), vcat(fill(breaks[1], 3), breaks, fill(breaks[end], 3)), ',')
 println("Wrote $(length(rows)) rows: $n events × $L lags")
