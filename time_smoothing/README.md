@@ -11,10 +11,10 @@ Each marginal penalty is split into penalized directions $R$ and unpenalized dir
 
 | Block | Name in `smoothing_parameters` | Meaning |
 | --- | --- | --- |
-| $N_x\otimes N_t$ | (unpenalized) | Linear slope with a constant or linear time course |
-| $R_x\otimes N_t$ | `x` | Curve with a constant or linear time course |
-| $N_x\otimes R_t$ | `time` | Linear slope changing smoothly over time |
-| $R_x\otimes R_t$ | `x × time` | Curve changing smoothly over time |
+| $N_x$ ⊗ $N_t$ | (unpenalized) | Linear slope with a constant or linear time course |
+| $R_x$ ⊗ $N_t$ | `x` | Curve with a constant or linear time course |
+| $N_x$ ⊗ $R_t$ | `time` | Linear slope changing smoothly over time |
+| $R_x$ ⊗ $R_t$ | `x × time` | Curve changing smoothly over time |
 
 Each penalized block has an identity penalty and its own variance, so REML estimates three smoothing strengths per spline.
 
