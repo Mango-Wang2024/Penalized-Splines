@@ -9,6 +9,8 @@ For epoched EEG, [UnfoldPenalizedSplines.jl](https://github.com/Mango-Wang2024/U
 
 ## Result
 
+![λ per time point: UnfoldPenalizedSplines (line) and mgcv (circles), for the x₁ and x₂ splines; λ ≥ 10⁸ is drawn at the dashed line](lambda_comparison.png)
+
 - 80 of 122 λ (2 splines × 61 time points) are below 10⁸ and agree with mgcv within a relative difference of 2.6e-4.
 - The other 42 are at least 10⁸ in both programs (27 are Inf in the package; mgcv gives at least 3.6e12). There the spline is a straight line and REML is flat in λ, so the exact value is arbitrary.
 

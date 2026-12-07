@@ -142,6 +142,7 @@ let
         ylims!(ax, 4, cap + 0.8)
     end
     Legend(fig[2, 1:2], fig.content[1]; orientation=:horizontal, framevisible=false)
+    save(joinpath(@__DIR__, "lambda_comparison.png"), fig)  # shown in README.md
     fig
 end
 
