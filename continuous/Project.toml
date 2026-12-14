@@ -1,0 +1,13 @@
+[deps]
+DelimitedFiles = "8bb1440f-4735-579b-a4ab-409b98df4dab"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+Unfold = "181c99d8-e21b-4ff3-b70b-c233eddec679"
+UnfoldPenalizedSplines = "9654e3a8-55bf-4a77-b081-151a250637a4"
+DataFrames = "a93c6f00-e57d-5684-b7b6-d8193f3e46c0"
+
+[sources]
+UnfoldPenalizedSplines = {url = "https://github.com/Mango-Wang2024/UnfoldPenalizedSplines.jl", rev = "01c2267"}
+
+[compat]
+Unfold = "0.8.14"
